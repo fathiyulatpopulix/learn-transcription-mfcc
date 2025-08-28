@@ -18,4 +18,7 @@ input/*
 !input/speaker_b.wav
 !input/conversation.wav
 
-output/
+output/*
+!output/mel_spectrogram_plot.png
+!output/spectrogram_plot.npy
+!output/mfcc_plot.png

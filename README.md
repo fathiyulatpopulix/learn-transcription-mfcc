@@ -10,6 +10,24 @@ A Streamlit application for audio analysis using Mel-Frequency Cepstral Coeffici
 - **Audio Visualization**: Generate spectrograms and MFCC plots
 - **Interactive Web Interface**: Easy-to-use Streamlit interface for audio processing
 
+## Visual Examples
+
+### Audio Analysis Visualizations
+
+The application generates various types of audio visualizations to help understand the MFCC analysis:
+
+#### MFCC Features
+![MFCC Plot](output/mfcc_plot.png)
+*MFCC coefficients showing the cepstral features used for speaker identification*
+
+#### Spectrogram Analysis
+![Spectrogram](output/spectrogram_plot.png)
+*Raw frequency spectrum analysis of the audio signal*
+
+#### Mel-Spectrogram
+![Mel-Spectrogram](output/mel_spectrogram_plot.png)
+*Mel-frequency spectrogram based on human auditory perception*
+
 ## Installation
 
 This project uses [uv](https://docs.astral.sh/uv/) for dependency management.
@@ -86,6 +104,11 @@ Mel-Frequency Cepstral Coefficients (MFCC) are features used in audio processing
 - Are based on human auditory perception
 - Commonly used for speech recognition and speaker identification
 - Effective for distinguishing between different speakers
+
+The visualizations above show how audio signals are transformed through different stages:
+1. **Raw Audio** → **Spectrogram**: Shows frequency content over time
+2. **Spectrogram** → **Mel-Spectrogram**: Applies mel-frequency scaling (mimics human hearing)
+3. **Mel-Spectrogram** → **MFCC**: Extracts cepstral coefficients for compact feature representation
 
 ## License
 
