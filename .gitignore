@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Allow input directory but ignore most wav files
+input/*
+!input/s.wav
+!input/o.wav
+!input/so.wav
+!input/speaker_a.wav
+!input/speaker_b.wav
+!input/conversation.wav
+
+output/
